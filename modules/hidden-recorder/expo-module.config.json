@@ -1,0 +1,9 @@
+{
+  "platforms": ["android", "ios"],
+  "android": {
+    "modules": ["com.custosdiretriz.hiddenrecorder.HiddenRecorderModule"]
+  },
+  "ios": {
+    "modules": ["HiddenRecorderModule"]
+  }
+}

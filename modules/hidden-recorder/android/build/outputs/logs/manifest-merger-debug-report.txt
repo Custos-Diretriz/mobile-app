@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml:2:13-83
+INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml:2:13-83
+	package
+		INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml
+	xmlns:android
+		ADDED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml:2:23-81
+uses-sdk
+INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml reason: use-sdk injection requested
+INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml
+INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml
+	android:targetSdkVersion
+		INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml
+	android:minSdkVersion
+		INJECTED from /home/cyberhackb/Custos Diretriz/Custos-Mobile/modules/hidden-recorder/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest11406582058339566486.xml
